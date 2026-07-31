@@ -7,32 +7,32 @@ export interface FAQItem {
 export const FAQ_ITEMS: FAQItem[] = [
   {
     question: "Where is City Vintage & Thrift LLC located?",
-    answer: "We are located in downtown Sheboygan, Wisconsin at 1131 N 8th St, Sheboygan, WI 53081.",
+    answer: "The store is located in downtown Sheboygan, Wisconsin at 1131 N 8th St, Sheboygan, WI 53081.",
     category: "Location",
   },
   {
-    question: "What are your store hours?",
-    answer: "Our publicly listed hours are Tuesday through Saturday from 10:00 AM to 6:00 PM. We are closed on Sunday and Monday.",
+    question: "What are the store's publicly listed hours?",
+    answer: "Publicly listed hours are Wednesday through Sunday from 9:00 AM to 5:00 PM. The store is closed on Monday and Tuesday. Please confirm hours directly with the business before visiting.",
     category: "General",
   },
   {
-    question: "What kind of items can I find at City Vintage & Thrift?",
-    answer: "Our store features a curated selection of pre-loved clothing, vintage outerwear, denim, accessories, statement jewelry, handbags, and seasonal apparel.",
+    question: "What kinds of items does City Vintage & Thrift offer?",
+    answer: "City Vintage & Thrift features curated secondhand clothing, vintage outerwear, denim, accessories, jewelry, and bags. Availability changes regularly in store.",
     category: "Inventory",
   },
   {
-    question: "What is the Community Free Store initiative?",
-    answer: "The Community Free Store is a dedicated program focused on providing clothing and essential support to local Sheboygan residents in need. For current community donation guidelines, drop-off events, or updates, please check our social media channels or visit us in store.",
+    question: "How does the Community Free Store operate?",
+    answer: "City Vintage & Thrift publicly shares updates about its Community Free Store, a community-support initiative connected with clothing and shoe donations. Event dates, donation needs, availability, and participation details may change, so visitors should check current Instagram or Facebook updates or contact the store directly.",
     category: "Free Store",
   },
   {
-    question: "Can I check current inventory or reserve items online?",
-    answer: "Because our inventory consists of unique, one-of-a-kind vintage items that rotate constantly, we do not offer online shopping or inventory reservations. We invite you to visit our store on 8th Street to explore the latest drops!",
+    question: "Can I view current inventory or order online?",
+    answer: "In-store inventory consists of pre-loved items that rotate regularly. The store does not offer online ordering. Visitors are encouraged to stop by 1131 N 8th St or follow social media updates.",
     category: "Inventory",
   },
   {
-    question: "How can I contact the store or get real-time updates?",
-    answer: "You can reach us by email at cityvintageandthrift@gmail.com or follow our Instagram (@cityvintageandthrift) and Facebook pages for daily updates, lookbooks, and community event announcements.",
+    question: "How can I contact the store?",
+    answer: "You can email cityvintageandthrift@gmail.com or follow official social media updates on Instagram (@cityvintageandthrift) and Facebook.",
     category: "General",
   },
 ];

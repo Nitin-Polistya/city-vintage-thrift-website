@@ -18,7 +18,6 @@ export default function LookbookModal({ item, onClose }: LookbookModalProps) {
   return (
     <AnimatePresence>
       <div className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 lg:p-8">
-        {/* Backdrop */}
         <motion.div
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
@@ -27,7 +26,6 @@ export default function LookbookModal({ item, onClose }: LookbookModalProps) {
           className="absolute inset-0 bg-[#272421]/80 backdrop-blur-md"
         />
 
-        {/* Modal Window */}
         <motion.div
           initial={{ opacity: 0, scale: 0.95, y: 20 }}
           animate={{ opacity: 1, scale: 1, y: 0 }}
@@ -35,35 +33,32 @@ export default function LookbookModal({ item, onClose }: LookbookModalProps) {
           transition={{ type: "spring", damping: 25, stiffness: 300 }}
           className="relative bg-[#FAF6EF] rounded-3xl overflow-hidden shadow-2xl max-w-4xl w-full max-h-[90vh] flex flex-col md:flex-row border border-[#263B32]/10 z-10"
         >
-          {/* Close Button */}
           <button
             onClick={onClose}
             className="absolute top-4 right-4 z-20 p-2 rounded-full bg-[#272421]/60 text-white hover:bg-[#B55D3D] transition-colors"
-            aria-label="Close modal"
+            aria-label="Close lookbook modal"
           >
             <X className="w-5 h-5" />
           </button>
 
-          {/* Modal Image Display */}
           <div className="relative w-full md:w-3/5 aspect-[4/5] bg-[#263B32]/10">
             <Image
               src={item.image}
-              alt={item.title}
+              alt={`${item.title} demonstration concept image`}
               fill
               sizes="(max-width: 768px) 100vw, 60vw"
               className="object-cover object-center"
             />
             <div className="absolute top-4 left-4 bg-[#FAF6EF]/90 backdrop-blur-md px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest text-[#263B32]">
-              {item.category} Look
+              {item.category} Concept
             </div>
           </div>
 
-          {/* Modal Metadata Info Sidebar */}
           <div className="w-full md:w-2/5 p-6 sm:p-8 flex flex-col justify-between space-y-6 overflow-y-auto">
             <div className="space-y-4">
               <div className="flex items-center space-x-2 text-xs font-bold uppercase tracking-widest text-[#B55D3D]">
                 <Sparkles className="w-3.5 h-3.5" />
-                <span>Editorial Lookbook ’26</span>
+                <span>Editorial Lookbook Concept</span>
               </div>
 
               <h3 className="editorial-heading text-3xl font-bold text-[#272421]">
@@ -74,7 +69,11 @@ export default function LookbookModal({ item, onClose }: LookbookModalProps) {
                 {item.description}
               </p>
 
-              <div className="pt-4 border-t border-[#263B32]/10 space-y-2">
+              <div className="p-3 rounded-lg bg-[#263B32]/5 border border-[#263B32]/10 text-[11px] text-[#272421]/75">
+                Demonstration photography. Products shown are not confirmed current store inventory.
+              </div>
+
+              <div className="pt-2 border-t border-[#263B32]/10 space-y-2">
                 <div className="flex justify-between text-xs">
                   <span className="text-[#272421]/60">Style Aesthetic</span>
                   <span className="font-semibold text-[#263B32]">Vintage Editorial</span>
@@ -83,22 +82,17 @@ export default function LookbookModal({ item, onClose }: LookbookModalProps) {
                   <span className="text-[#272421]/60">Location</span>
                   <span className="font-semibold text-[#263B32]">Sheboygan, WI</span>
                 </div>
-                <div className="flex justify-between text-xs">
-                  <span className="text-[#272421]/60">Availability</span>
-                  <span className="font-semibold text-[#B55D3D]">In Store Discovery</span>
-                </div>
               </div>
             </div>
 
-            {/* CTAs */}
-            <div className="space-y-3 pt-4 border-t border-[#263B32]/10">
+            <div className="space-y-3 pt-2">
               <a
                 href="#visit"
                 onClick={onClose}
                 className="w-full inline-flex items-center justify-center space-x-2 px-5 py-3 text-xs font-bold uppercase tracking-widest text-white bg-[#263B32] hover:bg-[#B55D3D] rounded-full transition-colors"
               >
                 <MapPin className="w-4 h-4 text-[#C69B45]" />
-                <span>Find Similar at 1131 N 8th St</span>
+                <span>Visit 1131 N 8th St</span>
               </a>
 
               <a
@@ -108,7 +102,7 @@ export default function LookbookModal({ item, onClose }: LookbookModalProps) {
                 className="w-full inline-flex items-center justify-center space-x-2 px-5 py-3 text-xs font-bold uppercase tracking-widest text-[#272421] bg-[#F4EBDD] border border-[#263B32]/15 hover:border-[#B55D3D] rounded-full transition-colors"
               >
                 <InstagramIcon className="w-4 h-4 text-[#B55D3D]" />
-                <span>View Daily Drops on IG</span>
+                <span>View Instagram Updates</span>
               </a>
             </div>
           </div>

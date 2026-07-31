@@ -7,33 +7,33 @@ export interface WhyVintageFeature {
 
 export const WHY_VINTAGE_FEATURES: WhyVintageFeature[] = [
   {
-    title: "One-of-a-Kind Unique Pieces",
+    title: "Distinctive & Unique Style",
     icon: "Sparkles",
-    description: "Express your personal style without wearing mass-produced items found in conventional retail chains.",
-    badge: "Individuality",
+    description: "Express your personal wardrobe style with one-of-a-kind secondhand pieces that stand out from mass retail.",
+    badge: "Personal Style",
   },
   {
-    title: "Affordable High Fashion",
+    title: "Accessible Secondhand Value",
     icon: "Tag",
-    description: "Access premium fabrics, designer vintage cuts, and artisanal stitching at accessible local thrift pricing.",
-    badge: "Value & Luxury",
+    description: "Discover classic cuts, interesting textures, and quality vintage materials at accessible thrift prices.",
+    badge: "Great Value",
   },
   {
-    title: "Sustainable Eco Shopping",
+    title: "Sustainable Fashion Choice",
     icon: "Leaf",
-    description: "Reduce your environmental footprint with zero manufacturing emissions and zero new resource consumption.",
-    badge: "Eco Conscious",
+    description: "Choosing secondhand clothes keeps existing garments in use and supports conscious local reuse.",
+    badge: "Eco Minded",
   },
   {
-    title: "Quality Craftsmanship",
+    title: "Distinctive Craftsmanship",
     icon: "ShieldCheck",
-    description: "Vintage garments were crafted with reinforced seams, natural textiles, and tailoring engineered for decades of wear.",
-    badge: "Built to Last",
+    description: "Many shoppers value older garments for their tailored seams, natural fibers, and enduring design features.",
+    badge: "Vintage Character",
   },
   {
-    title: "Community Impact",
+    title: "Local Community Connection",
     icon: "Users",
-    description: "Shopping locally directly strengthens Sheboygan's downtown commerce and supports community outreach programs.",
-    badge: "Local First",
+    description: "Shopping at independent local stores directly supports Sheboygan's downtown business community.",
+    badge: "Downtown Local",
   },
 ];

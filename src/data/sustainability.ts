@@ -7,40 +7,33 @@ export interface SustainabilityPillar {
 
 export const SUSTAINABILITY_PILLARS: SustainabilityPillar[] = [
   {
-    title: "Reduce Textile Waste",
+    title: "Keeping Garments in Circulation",
     iconName: "Trash2",
-    description: "Millions of tons of garments end up in landfills annually. Choosing pre-loved clothing directly diverts quality garments from disposal.",
-    impact: "Keeps quality garments in active circulation",
+    description: "Choosing secondhand clothing can help keep usable garments in active circulation and may reduce landfill textile waste.",
+    impact: "Extends garment utility",
   },
   {
-    title: "Give Clothing Another Life",
+    title: "Giving Clothing Another Life",
     iconName: "RotateCcw",
-    description: "Vintage pieces possess character and history. Re-wearing timeless garments preserves their story and craft for years to come.",
-    impact: "Extends garment lifespan by decades",
+    description: "Re-wearing pre-loved pieces preserves existing fashion history while lessening the immediate demand for newly manufactured items.",
+    impact: "Promotes circular fashion concepts",
   },
   {
-    title: "Choose Quality Materials",
+    title: "Valuing Quality Materials",
     iconName: "Sparkles",
-    description: "Garments crafted in past decades utilized superior natural fibers—pure wool, heavy denim, silk, and sturdy cotton—built to last.",
-    impact: "Superior durability over fast fashion",
+    description: "Quality varies by item, but many shoppers value vintage clothing for distinctive natural fibers, sturdy construction, and classic design.",
+    impact: "Focus on durable craft",
   },
   {
-    title: "Support Conscious Shopping",
+    title: "Conscious Shopping Choices",
     iconName: "HeartHandshake",
-    description: "Curating a intentional wardrobe reduces the environmental demand for water-intensive new cotton farming and chemical dye production.",
-    impact: "Saves thousands of gallons of water per item",
+    description: "Building a thoughtful wardrobe around secondhand items helps reduce overall consumer reliance on fast-fashion production cycles.",
+    impact: "Encourages mindful consumption",
   },
   {
-    title: "Creative Reuse",
+    title: "Creative Reuse & Upcycling",
     iconName: "Scissors",
-    description: "Upcycling and reimagining vintage textiles transforms old garments into fresh, fashion-forward statement pieces.",
-    impact: "Zero-waste textile innovation",
+    description: "Creative reuse and upcycling can extend the useful life of existing textiles and transform older garments into unique styles.",
+    impact: "Reduces raw fabric demand",
   },
-];
-
-export const IMPACT_METRICS = [
-  { value: "100%", label: "Curated Pre-Loved Garments" },
-  { value: "0", label: "Fast Fashion Mass Production" },
-  { value: "1131", label: "Downtown 8th St Destination" },
-  { value: "1", label: "Shared Sheboygan Community" },
 ];

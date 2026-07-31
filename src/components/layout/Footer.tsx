@@ -11,7 +11,7 @@ export default function Footer() {
         {/* Top Footer Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10">
           
-          {/* Brand Info Column */}
+          {/* Brand Info */}
           <div className="lg:col-span-5 space-y-4">
             <Link href="/" className="inline-block group">
               <span className="editorial-heading text-2xl sm:text-3xl font-bold tracking-tight text-white group-hover:text-[#B55D3D] transition-colors">
@@ -32,7 +32,7 @@ export default function Footer() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="p-2.5 rounded-full bg-white/5 hover:bg-[#B55D3D] text-white transition-colors duration-300"
-                aria-label="Instagram"
+                aria-label="Instagram page"
               >
                 <InstagramIcon className="w-4 h-4" />
               </a>
@@ -42,14 +42,14 @@ export default function Footer() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="p-2.5 rounded-full bg-white/5 hover:bg-[#748A91] text-white transition-colors duration-300"
-                aria-label="Facebook"
+                aria-label="Facebook page"
               >
                 <FacebookIcon className="w-4 h-4" />
               </a>
             </div>
           </div>
 
-          {/* Quick Navigation Column */}
+          {/* Quick Navigation */}
           <div className="lg:col-span-3 space-y-3">
             <h4 className="editorial-heading text-lg font-bold text-white uppercase tracking-wider">
               Navigation
@@ -68,7 +68,7 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Business Details Column */}
+          {/* Business Details */}
           <div className="lg:col-span-4 space-y-3">
             <h4 className="editorial-heading text-lg font-bold text-white uppercase tracking-wider">
               Store Details
@@ -90,8 +90,9 @@ export default function Footer() {
                 <Clock className="w-4 h-4 text-[#748A91] flex-shrink-0 mt-0.5" />
                 <div>
                   <span className="block font-semibold text-white">Publicly Listed Hours:</span>
-                  <span>Tue – Sat: 10:00 AM – 6:00 PM</span>
-                  <span className="block text-white/50">Sun &amp; Mon: Closed</span>
+                  <span>Wed – Sun: 9:00 AM – 5:00 PM</span>
+                  <span className="block text-white/50">Mon &amp; Tue: Closed</span>
+                  <span className="block text-[#C69B45] text-[10px] mt-0.5">Please confirm before visiting.</span>
                 </div>
               </div>
             </div>
@@ -110,10 +111,10 @@ export default function Footer() {
           </p>
         </div>
 
-        {/* Bottom Copyright */}
+        {/* Bottom Copyright - Item 8 Rule Check */}
         <div className="pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between text-[11px] text-[#F4EBDD]/60 gap-4">
-          <p>© {new Date().getFullYear()} City Vintage &amp; Thrift LLC Demonstration. All Rights Reserved.</p>
-          <p className="text-right">Designed &amp; Developed with Next.js 15, Tailwind v4 &amp; Framer Motion.</p>
+          <p>{BUSINESS_INFO.copyright}</p>
+          <p className="text-right">Designed &amp; Developed with Next.js 16, Tailwind CSS &amp; Framer Motion.</p>
         </div>
 
       </div>

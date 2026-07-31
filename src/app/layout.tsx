@@ -21,41 +21,36 @@ const jakarta = Plus_Jakarta_Sans({
 
 export const metadata: Metadata = {
   title: {
-    default: "City Vintage & Thrift LLC | Curated Vintage Fashion in Sheboygan, WI",
-    template: "%s | City Vintage & Thrift LLC",
+    default: "City Vintage & Thrift LLC | Unofficial Website Concept",
+    template: "%s | City Vintage & Thrift LLC Concept",
   },
   description:
-    "Discover thoughtfully curated vintage clothing, denim, accessories, and one-of-a-kind finds while supporting sustainability and community in downtown Sheboygan, WI.",
+    "An unofficial demonstration website concept for City Vintage & Thrift LLC in Sheboygan, WI. Showcasing secondhand fashion inspiration, sustainability, and community initiatives.",
   keywords: [
     "City Vintage & Thrift",
-    "Sheboygan vintage clothing",
-    "vintage fashion Wisconsin",
-    "thrift store Sheboygan",
-    "sustainable fashion",
-    "downtown Sheboygan shopping",
-    "pre-loved clothing",
-    "upcycled fashion",
-    "community free store Sheboygan",
+    "Sheboygan vintage fashion concept",
+    "downtown Sheboygan secondhand",
+    "vintage clothing inspiration",
+    "sustainable fashion Sheboygan",
   ],
-  authors: [{ name: "City Vintage & Thrift LLC" }, { name: "Nitin Sharma" }],
-  creator: "City Vintage & Thrift LLC",
-  publisher: "City Vintage & Thrift LLC",
+  authors: [{ name: "Nitin Sharma" }],
+  creator: "Nitin Sharma",
   metadataBase: new URL("https://city-vintage-thrift-website.vercel.app"),
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "City Vintage & Thrift LLC | Vintage Style With a Story",
+    title: "City Vintage & Thrift LLC | Website Concept by Nitin Sharma",
     description:
-      "Curated vintage clothing, sustainability, and community programs in downtown Sheboygan, WI. Explore our editorial collection.",
+      "Unofficial demo concept for City Vintage & Thrift LLC in downtown Sheboygan, WI. Showcasing curated vintage fashion, sustainability, and community support concepts.",
     url: "https://city-vintage-thrift-website.vercel.app",
-    siteName: "City Vintage & Thrift LLC",
+    siteName: "City Vintage & Thrift LLC Concept",
     images: [
       {
-        url: "https://images.unsplash.com/photo-1558769132-cb1aea458e5e?auto=format&fit=crop&w=1200&q=80",
+        url: "/images/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "City Vintage & Thrift LLC Editorial Fashion Concept",
+        alt: "City Vintage & Thrift LLC Demonstration Concept",
       },
     ],
     locale: "en_US",
@@ -63,23 +58,14 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "City Vintage & Thrift LLC | Curated Vintage Fashion",
+    title: "City Vintage & Thrift LLC | Website Concept",
     description:
-      "Thoughtfully curated secondhand fashion, sustainability, and community programs in downtown Sheboygan.",
-    images: [
-      "https://images.unsplash.com/photo-1558769132-cb1aea458e5e?auto=format&fit=crop&w=1200&q=80",
-    ],
+      "Demonstration website concept showcasing secondhand fashion inspiration in downtown Sheboygan.",
+    images: ["/images/og-image.jpg"],
   },
   robots: {
     index: true,
     follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-      "max-video-preview": -1,
-      "max-image-preview": "large",
-      "max-snippet": -1,
-    },
   },
 };
 

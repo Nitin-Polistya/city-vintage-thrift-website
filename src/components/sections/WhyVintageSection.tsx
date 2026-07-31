@@ -23,14 +23,14 @@ export default function WhyVintageSection() {
             The Vintage Advantage
           </span>
           <h2 className="editorial-heading text-4xl sm:text-5xl font-bold text-[#272421]">
-            Why Shop <span className="italic font-normal text-[#263B32]">Vintage &amp; Secondhand</span>?
+            Why Choose <span className="italic font-normal text-[#263B32]">Secondhand Fashion</span>?
           </h2>
           <p className="text-sm sm:text-base text-[#272421]/80 max-w-xl mx-auto">
-            Discover why conscious fashion enthusiasts in Sheboygan choose pre-loved vintage over fast fashion mass production.
+            Discover why conscious fashion enthusiasts in Sheboygan choose pre-loved vintage for personal style and sustainable shopping.
           </p>
         </div>
 
-        {/* Features Icon Cards (5 Cards Grid) */}
+        {/* Features Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {WHY_VINTAGE_FEATURES.map((feature, idx) => {
             const IconComp = ICON_COMPONENTS[feature.icon] || Sparkles;
@@ -41,9 +41,7 @@ export default function WhyVintageSection() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: idx * 0.1, duration: 0.6 }}
-                className={`p-8 rounded-2xl bg-[#FAF6EF] border border-[#263B32]/10 shadow-sm hover:shadow-xl transition-all duration-300 group space-y-4 flex flex-col justify-between ${
-                  idx === 3 || idx === 4 ? "lg:col-span-1" : ""
-                }`}
+                className="p-8 rounded-2xl bg-[#FAF6EF] border border-[#263B32]/10 shadow-sm hover:shadow-xl transition-all duration-300 group space-y-4 flex flex-col justify-between"
               >
                 <div className="space-y-4">
                   <div className="flex items-center justify-between">
@@ -65,7 +63,7 @@ export default function WhyVintageSection() {
                 </div>
 
                 <div className="pt-4 border-t border-[#263B32]/10 text-xs font-semibold text-[#263B32] group-hover:text-[#B55D3D] transition-colors">
-                  Curated for Sheboygan shoppers →
+                  Explore local secondhand style →
                 </div>
               </motion.div>
             );
