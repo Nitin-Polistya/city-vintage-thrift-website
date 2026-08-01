@@ -60,55 +60,64 @@ export default function LookbookSection() {
           ))}
         </div>
 
-        {/* Masonry / Grid Display */}
-        <motion.div layout className="columns-1 sm:columns-2 lg:columns-3 xl:columns-4 gap-6 [column-gap:1.5rem]">
+        {/* Masonry Display Container */}
+        <div className="columns-1 sm:columns-2 lg:columns-3 xl:columns-4 gap-6 [column-gap:1.5rem]">
           <AnimatePresence>
             {filteredItems.map((item, idx) => (
-              <motion.div
+              <article
                 key={item.id}
-                layout
-                initial={{ opacity: 0, scale: 0.95 }}
-                animate={{ opacity: 1, scale: 1 }}
-                exit={{ opacity: 0, scale: 0.95 }}
-                transition={{ duration: 0.35, delay: idx * 0.04 }}
                 onClick={() => setSelectedItem(item)}
                 className={`break-inside-avoid mb-6 w-full inline-block group relative rounded-2xl overflow-hidden cursor-pointer shadow-md hover:shadow-2xl transition-all duration-500 bg-[#263B32]/10 ${
-                  item.aspectRatio === "tall" ? "aspect-[3/5]" : "aspect-[4/5]"
+                  item.aspectRatio === "tall"
+                    ? "aspect-[3/5]"
+                    : item.aspectRatio === "square"
+                    ? "aspect-square"
+                    : item.aspectRatio === "landscape"
+                    ? "aspect-[4/3]"
+                    : "aspect-[4/5]"
                 }`}
               >
-                <Image
-                  src={item.image}
-                  alt={`${item.title} demonstration concept image`}
-                  fill
-                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
-                  className="object-cover object-center group-hover:scale-110 transition-transform duration-700 ease-out"
-                />
+                <motion.div
+                  initial={{ opacity: 0, scale: 0.95 }}
+                  animate={{ opacity: 1, scale: 1 }}
+                  exit={{ opacity: 0, scale: 0.95 }}
+                  transition={{ duration: 0.35, delay: idx * 0.04 }}
+                  className="relative w-full h-full"
+                >
+                  <Image
+                    src={item.image}
+                    alt={`${item.title} demonstration concept image`}
+                    fill
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, (max-width: 1280px) 33vw, 25vw"
+                    className="object-cover object-center group-hover:scale-110 transition-transform duration-700 ease-out"
+                  />
 
-                <div className="absolute inset-0 bg-gradient-to-t from-[#272421]/90 via-[#272421]/30 to-transparent opacity-60 group-hover:opacity-85 transition-opacity duration-300" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#272421]/90 via-[#272421]/30 to-transparent opacity-60 group-hover:opacity-85 transition-opacity duration-300" />
 
-                <div className="absolute top-4 left-4 bg-[#FAF6EF]/90 backdrop-blur-md px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider text-[#263B32] shadow">
-                  {item.category} Concept
-                </div>
+                  <div className="absolute top-4 left-4 bg-[#FAF6EF]/90 backdrop-blur-md px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider text-[#263B32] shadow">
+                    {item.category} Concept
+                  </div>
 
-                <div className="absolute top-4 right-4 p-2 rounded-full bg-white/20 backdrop-blur-md text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                  <Maximize2 className="w-4 h-4" />
-                </div>
+                  <div className="absolute top-4 right-4 p-2 rounded-full bg-white/20 backdrop-blur-md text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                    <Maximize2 className="w-4 h-4" />
+                  </div>
 
-                <div className="absolute bottom-5 left-5 right-5 text-white transform translate-y-2 group-hover:translate-y-0 transition-transform duration-300">
-                  <span className="text-[10px] font-semibold uppercase tracking-widest text-[#C69B45]">
-                    Concept #{item.id.replace("look-", "")}
-                  </span>
-                  <h3 className="editorial-heading text-xl font-bold text-white mt-0.5">
-                    {item.title}
-                  </h3>
-                  <p className="text-xs text-white/80 line-clamp-2 mt-1 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                    {item.description}
-                  </p>
-                </div>
-              </motion.div>
+                  <div className="absolute bottom-5 left-5 right-5 text-white transform translate-y-2 group-hover:translate-y-0 transition-transform duration-300">
+                    <span className="text-[10px] font-semibold uppercase tracking-widest text-[#C69B45]">
+                      Concept #{item.id.replace("look-", "")}
+                    </span>
+                    <h3 className="editorial-heading text-xl font-bold text-white mt-0.5">
+                      {item.title}
+                    </h3>
+                    <p className="text-xs text-white/80 line-clamp-2 mt-1 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                      {item.description}
+                    </p>
+                  </div>
+                </motion.div>
+              </article>
             ))}
           </AnimatePresence>
-        </motion.div>
+        </div>
 
         {/* Lightbox Modal */}
         <LookbookModal item={selectedItem} onClose={() => setSelectedItem(null)} />
