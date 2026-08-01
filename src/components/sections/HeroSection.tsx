@@ -9,23 +9,23 @@ import { InstagramIcon } from "@/components/ui/SocialIcons";
 export default function HeroSection() {
   return (
     <section className="relative min-h-screen pt-28 pb-16 lg:pt-36 lg:pb-24 flex items-center overflow-hidden bg-[#F4EBDD]">
-      {/* Background Subtle Magazine Grid Texture */}
+      {/* Background Subtle Texture */}
       <div className="absolute inset-0 bg-[radial-gradient(#263B32_0.7px,transparent_0.7px)] [background-size:24px_24px] opacity-10 pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
           
-          {/* Left Column: Editorial Typography & Copy */}
+          {/* Left Column: Editorial Copy */}
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
             className="lg:col-span-7 space-y-6 lg:pr-6"
           >
-            {/* Magazine Issue Tag */}
+            {/* Tag */}
             <div className="inline-flex items-center space-x-2 px-3.5 py-1.5 rounded-full bg-[#263B32]/10 border border-[#263B32]/15 text-[#263B32] text-xs font-semibold uppercase tracking-widest">
               <Sparkles className="w-3.5 h-3.5 text-[#B55D3D]" />
-              <span>Downtown Sheboygan, WI • Curated Secondhand</span>
+              <span>Downtown Sheboygan, WI • Secondhand Style</span>
             </div>
 
             {/* Main Headline */}
@@ -43,7 +43,6 @@ export default function HeroSection() {
 
             {/* CTAs Button Group */}
             <div className="pt-4 flex flex-wrap items-center gap-4">
-              {/* Button 1: Visit the Store */}
               <a
                 href="#visit"
                 className="inline-flex items-center justify-center px-7 py-4 text-xs font-bold uppercase tracking-widest text-white bg-[#263B32] hover:bg-[#1B2B24] rounded-full transition-all duration-300 shadow-md hover:shadow-lg hover:-translate-y-0.5 group"
@@ -52,7 +51,6 @@ export default function HeroSection() {
                 <span>Visit the Store</span>
               </a>
 
-              {/* Button 2: Explore the Collection */}
               <a
                 href="#collections"
                 className="inline-flex items-center justify-center px-7 py-4 text-xs font-bold uppercase tracking-widest text-[#272421] bg-transparent border-2 border-[#263B32] hover:bg-[#263B32] hover:text-white rounded-full transition-all duration-300 group"
@@ -61,7 +59,6 @@ export default function HeroSection() {
                 <span>Explore the Collection</span>
               </a>
 
-              {/* Button 3: Follow on Instagram */}
               <a
                 href={BUSINESS_INFO.socials.instagram.url}
                 target="_blank"
@@ -73,24 +70,24 @@ export default function HeroSection() {
               </a>
             </div>
 
-            {/* Bottom Quick Feature Highlights */}
+            {/* Quick Location & Correct Hours Highlights */}
             <div className="pt-8 grid grid-cols-3 gap-4 border-t border-[#263B32]/15">
               <div>
-                <span className="block text-2xl sm:text-3xl font-bold editorial-heading text-[#263B32]">1131</span>
-                <span className="text-xs uppercase tracking-wider text-[#272421]/70">N 8th St Sheboygan</span>
+                <span className="block text-xl sm:text-2xl font-bold editorial-heading text-[#263B32]">1131 N 8th St</span>
+                <span className="text-xs uppercase tracking-wider text-[#272421]/70">Sheboygan, WI</span>
               </div>
               <div>
-                <span className="block text-2xl sm:text-3xl font-bold editorial-heading text-[#B55D3D]">100%</span>
-                <span className="text-xs uppercase tracking-wider text-[#272421]/70">Pre-Loved &amp; Curated</span>
+                <span className="block text-xl sm:text-2xl font-bold editorial-heading text-[#B55D3D]">Wed – Sun</span>
+                <span className="text-xs uppercase tracking-wider text-[#272421]/70">9:00 AM – 5:00 PM</span>
               </div>
               <div>
-                <span className="block text-2xl sm:text-3xl font-bold editorial-heading text-[#673C45]">Free</span>
-                <span className="text-xs uppercase tracking-wider text-[#272421]/70">Community Store</span>
+                <span className="block text-xl sm:text-2xl font-bold editorial-heading text-[#673C45]">Community</span>
+                <span className="text-xs uppercase tracking-wider text-[#272421]/70">Free Store Initiative</span>
               </div>
             </div>
           </motion.div>
 
-          {/* Right Column: Editorial Hero Imagery Frame */}
+          {/* Right Column: Local Hero Image */}
           <motion.div
             initial={{ opacity: 0, scale: 0.95 }}
             animate={{ opacity: 1, scale: 1 }}
@@ -98,32 +95,28 @@ export default function HeroSection() {
             className="lg:col-span-5 relative"
           >
             <div className="relative mx-auto max-w-md lg:max-w-none">
-              {/* Decorative Backing Frame */}
               <div className="absolute -top-4 -left-4 w-full h-full border-2 border-[#B55D3D]/30 rounded-2xl pointer-events-none" />
               <div className="absolute -bottom-4 -right-4 w-full h-full bg-[#263B32]/10 rounded-2xl pointer-events-none" />
 
-              {/* Main Editorial Photo */}
+              {/* Main Local Hero Photo */}
               <div className="relative aspect-[4/5] rounded-2xl overflow-hidden shadow-2xl group">
                 <Image
-                  src="https://images.unsplash.com/photo-1558769132-cb1aea458e5e?auto=format&fit=crop&w=1200&q=85"
-                  alt="Curated Vintage Apparel at City Vintage & Thrift LLC"
+                  src="/images/hero-vintage-fashion.jpg"
+                  alt="Vintage fashion editorial concept for City Vintage & Thrift LLC"
                   fill
                   priority
                   sizes="(max-width: 1024px) 100vw, 45vw"
                   className="object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"
                 />
 
-                {/* Gradient Overlay for text contrast */}
                 <div className="absolute inset-0 bg-gradient-to-t from-[#272421]/80 via-transparent to-transparent opacity-80" />
 
-                {/* Floating Magazine Badge */}
                 <div className="absolute top-6 right-6 bg-[#FAF6EF]/90 backdrop-blur-md px-4 py-2 rounded-full border border-[#263B32]/15 shadow-lg">
                   <span className="text-[10px] font-bold uppercase tracking-widest text-[#263B32]">
-                    Editorial Lookbook ’26
+                    Editorial Concept
                   </span>
                 </div>
 
-                {/* Bottom Caption Overlay */}
                 <div className="absolute bottom-6 left-6 right-6 text-white space-y-1">
                   <div className="flex items-center justify-between text-xs font-semibold uppercase tracking-widest text-[#F4EBDD]">
                     <span>Sheboygan Vintage</span>
@@ -134,22 +127,6 @@ export default function HeroSection() {
                   </p>
                 </div>
               </div>
-
-              {/* Secondary Floating Card */}
-              <motion.div
-                initial={{ opacity: 0, x: -20 }}
-                animate={{ opacity: 1, x: 0 }}
-                transition={{ delay: 0.6, duration: 0.6 }}
-                className="absolute -bottom-6 -left-6 bg-[#FAF6EF] p-4 rounded-xl shadow-xl border border-[#263B32]/10 hidden sm:flex items-center space-x-3 max-w-xs"
-              >
-                <div className="w-10 h-10 rounded-full bg-[#B55D3D]/10 flex items-center justify-center text-[#B55D3D] flex-shrink-0">
-                  <Sparkles className="w-5 h-5" />
-                </div>
-                <div>
-                  <h4 className="text-xs font-bold uppercase tracking-wider text-[#272421]">Sustainable Fashion</h4>
-                  <p className="text-[11px] text-[#272421]/70">Zero fast fashion. Pure authentic vintage.</p>
-                </div>
-              </motion.div>
             </div>
           </motion.div>
 

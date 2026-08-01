@@ -8,13 +8,11 @@ import { InstagramIcon } from "@/components/ui/SocialIcons";
 export default function FinalCTASection() {
   return (
     <section className="py-24 bg-[#263B32] text-white relative overflow-hidden">
-      {/* Editorial Decorative Background Details */}
       <div className="absolute inset-0 bg-[radial-gradient(#F4EBDD_0.6px,transparent_0.6px)] [background-size:32px_32px] opacity-10 pointer-events-none" />
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-[#B55D3D]/15 rounded-full blur-3xl pointer-events-none" />
 
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10 space-y-8">
         
-        {/* Magazine Tag */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -26,7 +24,6 @@ export default function FinalCTASection() {
           <span>Downtown Sheboygan Destination</span>
         </motion.div>
 
-        {/* Headline */}
         <motion.h2
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -45,10 +42,9 @@ export default function FinalCTASection() {
           transition={{ duration: 0.6, delay: 0.2 }}
           className="text-base sm:text-lg text-[#F4EBDD]/85 max-w-xl mx-auto font-normal leading-relaxed"
         >
-          Step into our Sheboygan storefront at 1131 N 8th St to discover vintage treasures, support local sustainability, and experience community care.
+          Step into our Sheboygan storefront at 1131 N 8th St to discover vintage fashion inspiration, support local sustainability concepts, and connect with community programs.
         </motion.p>
 
-        {/* Buttons Group */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -56,7 +52,6 @@ export default function FinalCTASection() {
           transition={{ duration: 0.6, delay: 0.3 }}
           className="pt-4 flex flex-wrap items-center justify-center gap-5"
         >
-          {/* Button 1: Visit the Store */}
           <a
             href="#visit"
             className="inline-flex items-center justify-center px-8 py-4 text-xs font-bold uppercase tracking-widest text-[#272421] bg-[#F4EBDD] hover:bg-[#C69B45] hover:text-white rounded-full transition-all duration-300 shadow-xl hover:-translate-y-0.5 group"
@@ -66,7 +61,6 @@ export default function FinalCTASection() {
             <ArrowUpRight className="w-4 h-4 ml-1 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
           </a>
 
-          {/* Button 2: Follow on Instagram */}
           <a
             href={BUSINESS_INFO.socials.instagram.url}
             target="_blank"
@@ -78,9 +72,9 @@ export default function FinalCTASection() {
           </a>
         </motion.div>
 
-        {/* Store Hours Footnote */}
-        <div className="pt-8 text-xs text-[#F4EBDD]/60 font-medium">
-          Open Tuesday – Saturday • 10:00 AM – 6:00 PM • Closed Sun &amp; Mon
+        <div className="pt-8 text-xs text-[#F4EBDD]/70 font-medium space-y-1">
+          <p>Publicly listed hours: Wednesday – Sunday • 9:00 AM – 5:00 PM (Closed Mon &amp; Tue)</p>
+          <p className="text-[#C69B45] text-[11px]">{BUSINESS_INFO.hoursNotice}</p>
         </div>
 
       </div>

@@ -22,12 +22,15 @@
     font-feature-settings: "cv02", "cv03", "cv04", "cv11";
   }
 
+  /* Fix Sticky Navigation Overlap: Ensure section headings are never covered by sticky navbar */
+  section[id] {
+    scroll-margin-top: 110px;
+  }
+
   body {
     background-color: var(--background);
     color: var(--foreground);
     overflow-x: hidden;
-    selection-background-color: var(--orange);
-    selection-color: #ffffff;
   }
 
   ::selection {
@@ -58,18 +61,14 @@
   letter-spacing: -0.02em;
 }
 
-.editorial-card-shadow {
-  box-shadow: 0 10px 30px -10px rgba(39, 36, 33, 0.08);
-}
-
 .glass-nav {
-  background: rgba(244, 235, 221, 0.85);
+  background: rgba(244, 235, 221, 0.92);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
 }
 
 .glass-card {
-  background: rgba(250, 246, 239, 0.7);
+  background: rgba(250, 246, 239, 0.75);
   backdrop-filter: blur(8px);
   border: 1px solid rgba(38, 59, 50, 0.08);
 }
