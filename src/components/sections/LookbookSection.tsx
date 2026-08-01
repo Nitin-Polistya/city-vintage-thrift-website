@@ -61,19 +61,19 @@ export default function LookbookSection() {
         </div>
 
         {/* Masonry / Grid Display */}
-        <motion.div layout className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <motion.div layout className="columns-1 sm:columns-2 lg:columns-3 xl:columns-4 gap-6 [column-gap:1.5rem]">
           <AnimatePresence>
             {filteredItems.map((item, idx) => (
               <motion.div
                 key={item.id}
                 layout
-                initial={{ opacity: 0, scale: 0.9 }}
+                initial={{ opacity: 0, scale: 0.95 }}
                 animate={{ opacity: 1, scale: 1 }}
-                exit={{ opacity: 0, scale: 0.9 }}
-                transition={{ duration: 0.4, delay: idx * 0.05 }}
+                exit={{ opacity: 0, scale: 0.95 }}
+                transition={{ duration: 0.35, delay: idx * 0.04 }}
                 onClick={() => setSelectedItem(item)}
-                className={`group relative rounded-2xl overflow-hidden cursor-pointer shadow-md hover:shadow-2xl transition-all duration-500 bg-[#263B32]/10 ${
-                  item.aspectRatio === "tall" ? "sm:row-span-2 aspect-[3/5]" : "aspect-[4/5]"
+                className={`break-inside-avoid mb-6 w-full inline-block group relative rounded-2xl overflow-hidden cursor-pointer shadow-md hover:shadow-2xl transition-all duration-500 bg-[#263B32]/10 ${
+                  item.aspectRatio === "tall" ? "aspect-[3/5]" : "aspect-[4/5]"
                 }`}
               >
                 <Image
